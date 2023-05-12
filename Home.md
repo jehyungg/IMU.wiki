@@ -8,4 +8,3 @@ Welcome to the IMU wiki!
 * remove environment : conda remove -n (name) --all
 * enter environment : activate (name)
 * exit environment : deactivate (name)
-# sdf# 
